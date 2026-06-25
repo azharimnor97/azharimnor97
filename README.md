@@ -1,9 +1,9 @@
 # Hi there 👋 My name is Ahmad Azhari
 
-[![AWS MLE](images\aws-certified-machine-learning-engineer-associate-144x144.png)](https://www.credly.com/badges/03651dca-1823-4905-a669-e059dd7bfc55/public_url)
-[![AWS CLF](images\aws-certified-cloud-practitioner-144x144.png)](https://www.credly.com/badges/f38773d1-89e1-427d-8539-a53ec551af30/public_url)
-[![GDA](images\google-data-analytics-professional-certificate-140x140.png)](https://www.credly.com/badges/0ab53d2d-2d34-47c3-9b88-35c6fb8a96af/public_url)
-[![GADA](images\google-data-analytics-professional-certificate-140x140.png)](https://www.credly.com/badges/c14412d7-cb90-4294-82dd-9ddfc1a56ac5/public_url)
+[![AWS MLE](images/aws-certified-machine-learning-engineer-associate-144x144.png)](https://www.credly.com/badges/03651dca-1823-4905-a669-e059dd7bfc55/public_url)
+[![AWS CLF](images/aws-certified-cloud-practitioner-144x144.png)](https://www.credly.com/badges/f38773d1-89e1-427d-8539-a53ec551af30/public_url)
+[![GDA](images/google-data-analytics-professional-certificate-140x140.png)](https://www.credly.com/badges/0ab53d2d-2d34-47c3-9b88-35c6fb8a96af/public_url)
+[![GADA](images/google-data-analytics-professional-certificate-140x140.png)](https://www.credly.com/badges/c14412d7-cb90-4294-82dd-9ddfc1a56ac5/public_url)
 
 **ML Engineer | Data Professional | AWS Certified**
 

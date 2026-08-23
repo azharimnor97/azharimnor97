@@ -7,7 +7,34 @@
 
 **ML Engineer | Data Professional | AWS Certified**
 
-MSc Electrical Engineering graduate with hands-on experience building end-to-end machine learning pipelines, computer vision systems, and data engineering workflows. Currently an OJT Trainee at Robomy Sdn Bhd, working on YOLO-based road condition monitoring.
+MSc Electrical Engineering graduate with hands-on experience building end-to-end machine learning pipelines, object detection model for road defect detection, and data engineering workflows. AWS Certified Machine Learning Engineer Associate and Cloud Practitioner, with working knowledge of cloud infrastructure (S3, EC2, SageMaker), Python-based systems, and experiment tracking/MLOps tooling. Comfortable operating at the intersection of coding, data systems, and analytical rigour, with a track record of validating data integrity and flagging non-conforming records to protect system quality. Currently an OJT Trainee at Robomy Sdn Bhd, working on YOLO-based road condition monitoring.
+
+---
+
+## Experience
+
+**OJT Trainee** | Robomy Sdn Bhd  
+Setapak, Kuala Lumpur | May 2026 – August 2026
+
+* Trained an object detection model on the DEIMv2 architecture and benchmarked it against a YOLO baseline on a Jetson Orin Nano, comparing detection accuracy against on-device inference performance.  
+* Trained and evaluated 6-class YOLO-based road defect detection models for road condition monitoring, deployed in unstructured real-world environments.  
+* Ran image data quality reviews, validating annotations against project specification and flagging non-conforming data for re-collection.  
+* Annotated approximately 1,000 images across 6 defect classes in CVAT, maintaining labelling accuracy and consistency across the training dataset.  
+* Supported iterative training and evaluation cycles, tracking performance metrics across runs to identify where accuracy improved.
+
+**Graduate Research Assistant (Contract)** | Universiti Teknologi MARA   
+Shah Alam, Selangor | April 2021 – May 2022
+
+* Led a predictive analytics research project on nuclear reactor cooling system reliability, analysing large-scale operational datasets to identify performance patterns.  
+* Developed and evaluated machine learning models (KNN, decision tree) reaching 90% accuracy in predicting system behaviour, evaluated against a full set of performance metrics.  
+* Applied statistical methods and exploratory data analysis in Python to identify relationships and anomalies driving feature selection.  
+* Presented research findings at conferences & exhibitions, translating analytics results into insight for technical and non-technical audiences.
+
+**Technician (Internship & Part-Time)** | SS Hightech Sdn Bhd   
+Shah Alam, Selangor | July 2019 – December 2019
+
+* Performed functional testing and troubleshooting on products before deployment, documenting faults through to resolution.  
+* Provided direct client technical support and translated recurring user issues into product improvement recommendations.
 
 ---
 
